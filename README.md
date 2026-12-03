@@ -1,7 +1,9 @@
-# AEON — Adaptive Engine for Ontological Networks
+# AEON (Adaptive Engine for Ontological Networks)
 
 AEON is a C17 research implementation of a hybrid ontological database and
 knowledge-computation runtime.
+
+---
 
 ## Status: 0.1 foundation
 
@@ -22,13 +24,15 @@ Not yet implemented:
 - Vector ANN index and embedding pipeline
 - WAL, MVCC and crash-safe atomic snapshots
 - GPU kernels
-- Distributed sharding, replication, Raft and RPC<t_��>hlua require"cmp.utils.feedkeys".run(1)
-ý:
+- Distributed sharding, replication, Raft and RPC<t_€ý>hlua require"cmp.utils.feedkeys".run(1)
+Ã½:
 - Authentication, authorization and encryption
 
 Do not use this prototype as a production database or for durable critical data.
 The snapshot format is a native starter format and is not yet portable across
 all CPU architectures or compiler ABIs.
+
+---
 
 ## Build
 
@@ -41,6 +45,8 @@ ctest --test-dir build --output-on-failure
 
 OpenMP is optional. If unavailable, the parallel abstraction runs serially.
 
+---
+
 ## Initial data model
 
 A relationship is a triple:
@@ -51,17 +57,21 @@ Entity IDs are currently monotonically allocated per database instance.
 A distributed release must replace this with globally unique or
 partition-encoded identifiers and explicit ID allocation rules.
 
+---
+
 ## Scale-up plan
 
 1. Add sorted SPO/POS/OSP indexes and immutable graph segments.
 2. Add WAL + MVCC before concurrent write support.
 3. Implement AEONQL parsing, logical planning and cost-based optimisation.
-4. Implement semi-naive Datalog evaluation and pro<t_��>hlua require"cmp.utils.feedkeys".run(2)
-üvenance.
+4. Implement semi-naive Datalog evaluation and pro<t_€ý>hlua require"cmp.utils.feedkeys".run(2)
+Ã¼venance.
 5. Add vector storage and ANN indexes.
 6. Add GPU execution behind a backend interface.
 iiii7. Add partition maps, RPC, replication and consensus.
 8. Validate with workload-specific benchmarks and fault injection.
+
+---
 
 ## Design constraints
 
